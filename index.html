@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FlightScout — Cheapest Flights & Best Routes</title>
+    <meta name="description" content="Find the cheapest flights and smart route suggestions to save money right now." />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <h1>FlightScout</h1>
+      <p>Find the cheapest flights and smartest routes — fast.</p>
+    </header>
+
+    <main class="container">
+      <section class="card search-card">
+        <h2>Search</h2>
+        <form id="searchForm">
+          <div class="grid">
+            <label>From
+              <input id="from" type="text" placeholder="LON" required />
+            </label>
+            <label>To
+              <input id="to" type="text" placeholder="JFK" required />
+            </label>
+            <label>Date
+              <input id="date" type="date" required />
+            </label>
+            <label>Budget (£)
+              <input id="budget" type="number" min="50" step="10" value="500" required />
+            </label>
+          </div>
+          <button type="submit">Find Cheapest Options</button>
+        </form>
+      </section>
+
+      <section class="card" id="resultsCard" hidden>
+        <h2>Best Deals Right Now</h2>
+        <ul id="results"></ul>
+      </section>
+
+      <section class="card" id="routesCard" hidden>
+        <h2>Smart Route Suggestions</h2>
+        <ul id="routes"></ul>
+      </section>
+    </main>
+
+    <footer>
+      <small>Demo data for MVP. Next step: hook into live flight APIs.</small>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
